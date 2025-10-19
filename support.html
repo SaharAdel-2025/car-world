@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - CarWorld</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="top-nav">  <!-- Top navbar on contact page -->
+        <div class="logo">CarWorld</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#cars">Cars</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-logo">Menu</div>
+        <ul>
+            <li><a href="index.html" onclick="closeSidebar()">Home</a></li>
+            <li><a href="index.html#cars" onclick="closeSidebar()">Cars</a></li>
+            <li><a href="index.html#about" onclick="closeSidebar()">About</a></li>
+            <li><a href="#contact" onclick="closeSidebar()">Contact</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <button class="hamburger" onclick="toggleSidebar()">&#9776;</button>
+        </header>
+
+        <section id="contact" class="contact-form">
+            <h2>Contact Us for Car Inquiries</h2>
+            <p>Fill out the form below to inquire about our featured cars or ask questions.</p>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <select id="carSelect" required>
+                    <option value="">Select a Car</option>
+                    <option value="Tesla Model S">Tesla Model S</option>
+                    <option value="Ford Mustang">Ford Mustang</option>
+                    <option value="Toyota Camry">Toyota Camry</option>
+                    <option value="Mercedes">Mercedes </option>
+
+                    <option value="porsche"> porsche</option>
+                <option value="Other">Other</option>
+                
+                </select>
+                <textarea id="message" placeholder="Your Message or Inquiry" required></textarea>
+                <button type="submit">Send Inquiry</button>
+            </form>
+            <p id="response"></p>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 CarWorld. All rights reserved to sahar.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
